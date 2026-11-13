@@ -1,0 +1,13 @@
+{
+  "uuid": "sound-output-manager@psantoss26",
+  "name": "Sound Output Manager",
+  "description": "Rename and hide sound outputs in the Quick Settings output menu, so unused devices (like monitors' HDMI audio) stop cluttering the list.",
+  "shell-version": [
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.sound-output-manager",
+  "version": 1,
+  "url": "https://github.com/Psantoss26/sound-output-manager"
+}

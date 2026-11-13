@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.sound-output-manager"
+          path="/org/gnome/shell/extensions/sound-output-manager/">
+    <key name="overrides" type="s">
+      <default>'{}'</default>
+      <summary>Per-device overrides</summary>
+      <description>JSON object: device key → {"name": string, "hidden": bool}.</description>
+    </key>
+    <key name="known-devices" type="s">
+      <default>'{}'</default>
+      <summary>Devices seen by the shell</summary>
+      <description>JSON object: device key → {"label": original label, "lastSeen": unix time}. Written by the extension, read by the preferences window.</description>
+    </key>
+  </schema>
+</schemalist>
