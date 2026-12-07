@@ -19,3 +19,7 @@ En Wayland, cierra sesión y vuelve a entrar la primera vez. Después, los cambi
 ## Cómo identifica cada salida
 
 Clave = descripción de la tarjeta + puerto (`GB203 High Definition Audio Controller#hdmi-output-1`), que no cambia aunque cambie el perfil de la tarjeta. Las salidas sin puerto usan el nombre del sink de PipeWire.
+
+## Licencia
+
+[MIT](LICENSE)
